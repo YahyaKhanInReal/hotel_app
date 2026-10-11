@@ -54,10 +54,10 @@ class AddNewCardScreen extends StatelessWidget {
               CustomFieldInput(title: "Enter Holder Name"),
               SizedBox(height: 15.h),
               Row(
-                mainAxisAlignment: .spaceAround,
+                mainAxisAlignment: .spaceBetween,
                 children: [
                   SizedBox(
-                    width: 155.w,
+                    width: 165.w,
                     child: Column(
                       crossAxisAlignment: .start,
                       children: [
@@ -75,7 +75,7 @@ class AddNewCardScreen extends StatelessWidget {
                     ),
                   ),
                   SizedBox(
-                    width: 155.w,
+                    width: 165.w,
                     child: Column(
                       crossAxisAlignment: .start,
                       children: [

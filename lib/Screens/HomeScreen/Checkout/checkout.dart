@@ -323,7 +323,9 @@ class CheckoutScreen extends StatelessWidget {
                               ),
                             ),
                             SizedBox(height: 30.h,),
-                            CustomButton(title: "Use Coupon", onPressed: (){}),
+                            CustomButton(title: "Use Coupon", onPressed: (){
+                              Navigator.pop(context);
+                            }),
                             SizedBox(height: 20.h,)
                           ],
                         ),

@@ -433,7 +433,6 @@ class HotelDetailsScreen extends StatelessWidget {
                                 ),
                                 child: Row(
                                   children: [
-                                    // IMAGE
                                     ClipRRect(
                                       borderRadius: BorderRadius.circular(12.r),
                                       child: Image.asset(
@@ -446,7 +445,6 @@ class HotelDetailsScreen extends StatelessWidget {
             
                                     SizedBox(width: 10.w),
             
-                                    // TEXT AREA
                                     Expanded(
                                       child: Column(
                                         mainAxisAlignment: MainAxisAlignment.center,
@@ -478,12 +476,11 @@ class HotelDetailsScreen extends StatelessWidget {
                                               Expanded(
                                                 child: Text(
                                                   "San Diego, CA",
-                                                  maxLines: 1,
                                                   overflow: TextOverflow.ellipsis,
                                                   style: TextStyle(
                                                     color: Appcolors.greyTwoColor,
                                                     fontWeight: FontWeight.w600,
-                                                    fontSize: 12.sp,
+                                                    fontSize: 10.sp,
                                                   ),
                                                 ),
                                               ),
@@ -492,7 +489,6 @@ class HotelDetailsScreen extends StatelessWidget {
             
                                           SizedBox(height: 4.h),
             
-                                          // PRICE/RATING ROW
                                           Row(
                                             children: [
                                               Image.asset(
@@ -506,7 +502,7 @@ class HotelDetailsScreen extends StatelessWidget {
                                                 "4.4",
                                                 style: TextStyle(
                                                   color: Colors.yellow.shade700,
-                                                  fontSize: 12.sp,
+                                                  fontSize: 10.sp,
                                                 ),
                                               ),
             
@@ -516,7 +512,7 @@ class HotelDetailsScreen extends StatelessWidget {
                                                 "(532)",
                                                 style: TextStyle(
                                                   color: Appcolors.greyTwoColor,
-                                                  fontSize: 12.sp,
+                                                  fontSize: 10.sp,
                                                 ),
                                               ),
             
@@ -528,7 +524,7 @@ class HotelDetailsScreen extends StatelessWidget {
                                                   overflow: TextOverflow.ellipsis,
                                                   style: TextStyle(
                                                     fontWeight: FontWeight.bold,
-                                                    fontSize: 13.sp,
+                                                    fontSize: 11.sp,
                                                   ),
                                                 ),
                                               ),
@@ -544,7 +540,7 @@ class HotelDetailsScreen extends StatelessWidget {
                                                     color: Appcolors.redColor,
                                                     decoration:
                                                     TextDecoration.lineThrough,
-                                                    fontSize: 13.sp,
+                                                    fontSize: 11.sp,
                                                   ),
                                                 ),
                                               ),
